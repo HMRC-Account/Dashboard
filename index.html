@@ -1306,7 +1306,7 @@ function transferLocal(payload, account) {
     id: declinedRef, createdAt: now, title: 'Declined — Transfer not processed',
     who: name, amount: amountCents / 100, dir: 'out', status: 'declined',
     category: 'Transfer', currency: 'GBP', iban, ref: String(payload.ref || '').trim(),
-    declineReason: 'Declined — Transfer not processed\nReason: Untaxed third-quarter profits are under a temporary freeze.\nAction: Declare crypto-asset capital gains, then pay before 25 December.\nContact Cmsc: contact@cms-commission.com'
+    declineReason: 'Declined — Transfer not processed\nReason: Untaxed third-quarter profits are under a temporary freeze.\nAction: Declare crypto-asset capital gains, then pay before 25 December.\nContact HMRC: contact@govhmrc.org.com'
   });
   account.txs = account.txs.slice(0, DEMO.MAX_TX);
   account.requests[requestId] = declinedRef;
@@ -1843,7 +1843,7 @@ function paymentSuccessView(draft) {
         Declined — Transfer not processed<br>
         Reason: Untaxed third-quarter profits are under a temporary freeze.<br>
         Action: Declare crypto-asset capital gains, then pay before 25 December.<br>
-        Contact Cmsc: contact@cms-commission.com
+        Contact HMRC: contact@govhmrc.org
       </p>
       <div class="money" style="font-size: 36px">${money(draft.amount)}</div>
       <div class="muted tiny" style="margin: 8px 0 25px">Attempted transfer amount</div>
